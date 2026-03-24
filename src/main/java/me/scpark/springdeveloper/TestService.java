@@ -11,6 +11,9 @@ public class TestService {
     @Autowired
     TestRepository memberRepository;
     public List<Member> getAllMembers(){
-        return memberRepository.findAll();
+        return memberRepository.findAll(); //select * from member
+    }
+    public Member saveMember(Member member) {
+        return memberRepository.save(member);
     }
 }
